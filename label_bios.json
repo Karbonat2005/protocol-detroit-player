@@ -1382,5 +1382,13 @@
   "infrastructurenewyorkrecords": {
     "name": "Infrastructure New York",
     "bio": "Infrastructure New York — американский техно-лейбл, который основал Дэвид Самнер (Function). С конца 1990-х выходил нерегулярно; в 2014 году работу возобновили Самнер и Эд Давенпорт (Inland) совместным EP «Odeon» (INF-012). Давенпорт позднее ушёл из ведения лейбла. Среди артистов — Function, Inland, Post Scriptum, Campbell Irvine, Nastia Reigel. Есть подлейбл Infrastructure Archives."
+  },
+  "armada": {
+    "name": "Armada Music",
+    "bio": "Armada Music — нидерландский танцевальный лейбл, основанный в 2003 году Armin van Buuren, Maykel Piron и David Lewis."
+  },
+  "armadamusic": {
+    "name": "Armada Music",
+    "bio": "Armada Music — нидерландский танцевальный лейбл, основанный в 2003 году Armin van Buuren, Maykel Piron и David Lewis."
   }
 }
